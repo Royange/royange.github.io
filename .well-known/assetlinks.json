@@ -1,12 +1,14 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "com.ronyanglab.twa",
       "sha256_cert_fingerprints": [
-        "REPLACE_WITH_UPLOAD_KEY_SHA256",
-        "REPLACE_WITH_PLAY_APP_SIGNING_KEY_SHA256"
+        "74:B0:43:14:AA:51:66:C6:0B:EA:36:83:7C:08:55:30:19:B7:34:B9:D7:B4:B9:AE:58:35:1C:43:92:C7:A0:E5",
+        "7E:DD:2C:FF:19:3B:71:0A:F9:60:2C:78:D1:77:4C:AF:92:24:7D:85:15:95:1C:FB:47:48:DE:DD:05:CB:65:AB"
       ]
     }
   }
